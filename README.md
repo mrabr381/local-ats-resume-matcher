@@ -21,12 +21,6 @@ fixes — without your resume ever leaving your machine.
 > uploaded. (The previous static sample report is still at
 > [mrabr381.github.io/local-ats-resume-matcher](https://mrabr381.github.io/local-ats-resume-matcher/).)
 
-![Live demo — sample report: a fictional resume scored 36/100 against a real NHS job posting, with matched and missing keywords](assets/screenshot.png)
-*Screenshot of the live sample report — a fictional Junior Data Analyst resume scored 36/100 against a real anonymised NHS Jobs posting.*
-
-![Demo in use — clicking "Score my resume" on the pre-filled sample gives 36/100, with the score breakdown, matched/missing keywords and prioritised fixes](demo/screenshot.png)
-*The live demo in use — the pre-filled sample scores **36/100**, with the breakdown (keyword coverage 2.5/50, skills 4/20, experience & education 15/15, formatting 15/15), matched/missing keywords and prioritised fixes.*
-
 ![Demo in motion — the sample scores 36/100 as soon as "Score my resume" is clicked](demo/demo.gif)
 *The demo in motion — one click on "Score my resume" and the 36/100 result appears.*
 
