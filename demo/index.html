@@ -33,6 +33,13 @@
   summary{cursor:pointer;font-weight:600}
   .muted{color:#666;font-size:.9rem}
   .hint{font-weight:400;font-size:.9rem;color:#666}
+  /* Phones: keep the score table's per-row bars visible instead of squeezed
+     to a sliver, and tighten cell padding so nothing crowds the edges. */
+  @media (max-width:560px){
+    th,td{padding:.4rem .45rem;font-size:.88rem}
+    td.sub{padding-left:1rem}
+    table td:last-child{min-width:56px}
+  }
 </style>
 </head>
 <body>
